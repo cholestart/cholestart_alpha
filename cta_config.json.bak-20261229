@@ -1,0 +1,13 @@
+{
+ "public": "https://cholestart.github.io/cholestart_alpha/",
+ "count": 10,
+ "tag": "{media}_cholestart_ver{n}",
+ "cta": ["CTA"],
+ "media": {
+  "meta": "https://rcv.monkey-ads.com/api/click?id=66811fea12d921518eba9a41aecf3722801d64fe56dd26703bb5334516c407fa&mktag=●●●",
+  "tiktok": "https://rcv.monkey-ads.com/api/click?id=689cd8413c4a8e948f1077465a5a3ff70b10afc386aeda1025c81e18c8a9b7fd&mktag=●●●",
+  "yts": "https://rcv.monkey-ads.com/api/click?id=8473d93f2d2ee54f24b7e0c9c83f92cbfc30c5b315b90343851624ea184893b3&mktag=●●●"
+ },
+ "folders": {"meta": "m", "tiktok": "t", "yts": "y"},
+ "page": "{nn}"
+}
